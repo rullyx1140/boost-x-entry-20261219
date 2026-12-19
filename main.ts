@@ -1,7 +1,8 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync } from "node:fs";
+import { join } from "node:path";
 
-const data = readFileSync("POSTS.json", "utf-8");
-const posts = JSON.parse(data) as { posts: string[] };
+const botDir = process.env.MAKEFUN_BOT_DIR ?? "/bot";
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
-writeFileSync("output.json", JSON.stringify(posts, null, 2) + "\n");
-console.log(posts.posts.join("\n"));
+mkdirSync(outDir, { recursive: true });
+copyFileSync(join(botDir, "POSTS.json"), join(outDir, "POSTS.json"));
