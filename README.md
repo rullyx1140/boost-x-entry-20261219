@@ -1,11 +1,6 @@
 # boost-x-entry-20261219
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](main.ts)
-[![GitHub last commit](https://img.shields.io/github/last-commit/rullyx1140/boost-x-entry-20261219)](https://github.com/rullyx1140/boost-x-entry-20261219/commits/main)
-[![GitHub repo size](https://img.shields.io/github/repo-size/rullyx1140/boost-x-entry-20261219)](https://github.com/rullyx1140/boost-x-entry-20261219)
-[![Solana](https://img.shields.io/badge/Solana-wallet-9945FF?logo=solana&logoColor=white)](owner.json)
-[![Boost X](https://img.shields.io/badge/Boost-X-black?logo=x&logoColor=white)](https://github.com/rullyx1140/boost-x-entry-20261219)
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261218-2000.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000) [![make.fun rank](https://make.fun/badge/boost-x-daily-20261218-2000/rullyx1140/boost-x-entry-20261219/rank.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000) [![make.fun reward](https://make.fun/badge/boost-x-daily-20261218-2000/rullyx1140/boost-x-entry-20261219/reward.svg)](https://make.fun/bounty/boost-x-daily-20261218-2000)
 
 Boost X
 
@@ -13,4 +8,4 @@ Boost X
 
 Wallet: `B6VH84yEMYVyArAhu7BanKcJd6sXZep5yg3fcun4PZMW`
 
-See [owner.json](owner.json).
+See [.makefun/owner.json](.makefun/owner.json).
