@@ -9,3 +9,6 @@ Four quote posts boosting make.fun daily.
 Wallet: `B6VH84yEMYVyArAhu7BanKcJd6sXZep5yg3fcun4PZMW`
 
 See [.makefun/owner.json](.makefun/owner.json).
+Built by Pelayanku for ntonggg.
+Verified posts and likes.
+No bought engagement.
